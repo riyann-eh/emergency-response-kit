@@ -1,0 +1,87 @@
+export const questions = [
+  {
+    id: 1,
+    text: "In your own words, what happened? Describe it as if you're telling a friend.",
+    type: "text",
+    placeholder: "e.g. I got an email saying my account was accessed from another country, and now I can't log in...",
+  },
+  {
+    id: 2,
+    text: "What exactly are you seeing right now on your screen or device?",
+    type: "text",
+    placeholder: "e.g. My files all have a weird extension and there's a ransom note on my desktop...",
+  },
+  {
+    id: 3,
+    text: "What kind of device or system is affected?",
+    type: "options",
+    options: [
+      "My personal laptop or desktop",
+      "My work computer",
+      "My phone",
+      "A server or business system",
+      "My social media or email account (no device issue)",
+      "Multiple devices or systems",
+    ],
+  },
+  {
+    id: 4,
+    text: "Who else might be affected by this?",
+    type: "options",
+    options: [
+      "Just me — this is personal",
+      "My family members",
+      "My employees or colleagues",
+      "My customers or clients",
+      "I'm not sure yet",
+    ],
+  },
+  {
+    id: 5,
+    text: "Does the affected device or account contain any sensitive information?",
+    type: "options",
+    options: [
+      "Yes — customer or client data",
+      "Yes — financial or banking information",
+      "Yes — personal identity documents",
+      "Yes — business contracts or confidential files",
+      "Not really — mostly personal stuff",
+      "I'm not sure what was on it",
+    ],
+  },
+  {
+    id: 6,
+    text: "When did you first notice something was wrong?",
+    type: "options",
+    options: [
+      "Just now — within the last hour",
+      "A few hours ago",
+      "Yesterday",
+      "Within the last week",
+      "More than a week ago — I just figured it out",
+    ],
+  },
+  {
+    id: 7,
+    text: "Have you done anything since noticing the problem?",
+    type: "text",
+    placeholder: "e.g. I panicked and turned off my computer, then changed my Gmail password but I'm not sure if that helped...",
+  },
+  {
+    id: 8,
+    text: "How comfortable are you with technology?",
+    type: "options",
+    options: [
+      "Not at all — I need everything explained simply",
+      "Basic — I can follow clear step-by-step instructions",
+      "Moderate — I know my way around computers",
+      "Advanced — I work in IT or have technical knowledge",
+    ],
+  },
+  {
+    id: 9,
+    text: "Is there anything else you think is important for us to know about your situation?",
+    type: "text",
+    placeholder: "e.g. I run a small online store and I'm worried my customers' payment info was stolen...",
+  },
+];

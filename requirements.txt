@@ -1,0 +1,31 @@
+# Project Technical Specifications & Requirements
+
+This document outlines the technical environment and dependencies required to run the Emergency Response Kit.
+
+## 🛠️ Software Requirements
+
+### Environment
+- **Node.js**: v18.0.0 or higher (Recommended: v20.x LTS)
+- **NPM**: v9.0.0 or higher
+- **Browser**: Modern web browser (Chrome, Firefox, Edge, Safari) with JavaScript enabled
+
+### Core Technologies (Frontend)
+- **React**: ^19.2.5 (UI Framework)
+- **Vite**: ^6.0.0+ (Build Tool & Dev Server)
+- **Tailwind CSS**: ^4.0.0 (Styling Engine)
+
+### Libraries & Dependencies
+- **Axios**: ^1.7.0+ (API Requests)
+- **jsPDF**: ^2.5.0+ (PDF Document Generation)
+- **Lucide React**: (Icon set)
+
+## 🤖 Artificial Intelligence Integration
+- **LLM Engine**: LLaMA 3.3 70B (Versatile)
+- **API Provider**: Groq Cloud API
+- **Context Window**: Optimized for high-speed, low-latency incident response
+
+## 🖥️ Recommended Hardware Specs
+- **Processor**: 1.6 GHz or faster (Dual-core minimum)
+- **RAM**: 4GB minimum (8GB recommended for development)
+- **Storage**: 500MB free space (for node_modules and build artifacts)
+- **Internet**: Active connection required for AI response generation
